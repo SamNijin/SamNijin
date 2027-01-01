@@ -1,130 +1,216 @@
-![banner](https://github.com/SamNijin/SamNijin/blob/main/Sam-github-banner.png)
 
+<div align="center">
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102C3E,100:164E63&height=230&section=header&text=Sam%20Nijin%20S&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Agentic%20Systems%20%7C%20Data%20Engineering%20%7C%20Enterprise%20Integration&descSize=13&descAlignY=55" width="100%" alt="Sam Nijin S" />
 
-<h1 align="center">Hey there 👋, I am Sam Nijin S</h1>
-<h3 align="center"> AI Engineer | Data Science </h3>
-<h5 align="center">Aspiring Artificial Intelligence Research Scientist | Researcher | CSE'24 | Interested much on Image Processing and IoT to make things autonomous</h5>
+### Engineering intelligent systems. Architecting scalable data solutions.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-samnijin.com-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://samnijin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/sam-nijin/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:samnijin562@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/samnijin)
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=samnijin&label=Profile%20views&color=0e75b6&style=flat" alt="samnijin" /> </p>
+</div>
 
-<!-- <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=samnijin" alt="samnijin" /></a> </p> -->
+---
 
-### About Me
+## About Me
 
-- 🔭 I’m currently working on **Covid Pneumonia Diagnosis of Lungs CT Scans using Transfer Learning and Ensemble Techniques**
+I'm **Sam Nijin S**, a technology professional working at the intersection of Artificial Intelligence, Data Engineering, Enterprise Integration, and Software Engineering.
 
-<!--- 🌱 I’m currently learning **Power BI**-->
+I specialize in engineering intelligent applications, agentic AI systems, scalable data platforms, and enterprise automation solutions. My experience spans solution architecture, technical leadership, enterprise consulting, and applied AI research.
 
-- 💬 Ask me about **Python, React, SQL, Opencv-Python, Pandas, SeaBorn, Machine Leaning, CNN, Data Analytics**
+Passionate about transforming complex challenges into intelligent, reliable, and scalable technology solutions.
 
-- 📫 Contact me on **samnijin562@gmail.com** | **samnijin@outlook.com**
+- **Focus:** Agentic AI, Data Engineering & Enterprise Integration
+- **Interests:** Intelligent Systems, Cloud Architecture & Applied AI
+- **Mindset:** Research-driven engineering and continuous innovation
+- **Portfolio:** [samnijin.com](https://samnijin.com)
 
-- ⚡ Fact about me **Intensive Learner to inherit new skills**
+---
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://twitter.com/samnijins" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="Sam Nijin" height="30" width="40" /></a>
-  <a href="https://www.linkedin.com/in/sam-nijin/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="sam nijin" height="30" width="40" /></a>
-  <a href="https://stackoverflow.com/users/21349615" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="21349615" height="30" width="40" /></a>
-  <a href="https://kaggle.com/samnijin" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="samnijin" height="30" width="40" /></a>
-  <a href="https://instagram.com/samnijin_s" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="samnijin_s" height="30" width="40" /></a>
-  <a href="https://www.hackerrank.com/samnijin562" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="samnijin562" height="30" width="40" /></a>
-</p>
+## Core Expertise
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> 
-<!--   <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> 
-    <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/>
-  </a> -->
-<!--   <a href="https://www.blender.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://download.blender.org/branding/community/blender_community_badge_white.svg" alt="blender" width="40" height="40"/> 
-  </a> -->
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/>
-  </a>
-<!--   <a href="https://firebase.google.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/>
-  </a> -->
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-<!--   <a href="https://hadoop.apache.org/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/apache_hadoop/apache_hadoop-icon.svg" alt="hadoop" width="40" height="40"/>
-  </a> -->
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-<!--   <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/>
-  </a> -->
-<!--   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
-  </a> -->
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a> 
-  <a href="https://opencv.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/>
-  </a> 
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  </a> 
-<!--   <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/>
-  </a>  -->
-  <a href="https://postman.com" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> 
-  </a>
-  <a href="https://www.python.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a> 
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/>
-  </a> 
-  <a href="https://redux.js.org" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/>
-  </a> 
-  <a href="https://sass-lang.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/sass/sass-original.svg" alt="sass" width="40" height="40"/> 
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> 
-  </a>
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> 
-    <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> 
-  </a> 
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
-  </a> 
-  <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> 
-    <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/>
-  </a>
-<!--   <a href="https://unrealengine.com/" target="_blank" rel="noreferrer"> 
-    <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> 
-  </a> -->
-<!--   <a href="https://www.adobe.com/products/xd.html" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/adobe-xd.svg" alt="xd" width="40" height="40"/> 
-  </a> -->
-</p>
-<p align="left">
-<!--   <a href="http://www.github.com/SamNijin"><img src="https://github-readme-stats.vercel.app/api?username=SamNijin" alt="Sam Nijin GitHub stats" width="480px"  align="left"/></a> -->
-  </p>
-<p align="left" width="100%">
-<a href="http://www.github.com/SamNijin"><img src="https://github-readme-streak-stats.herokuapp.com/?user=SamNijin" width="480px" align="left"/></a></p>
-<!-- <p align="left" style="  margin-inline: 35px;">
-  <a href="https://github.com/SamNijin" align="right"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SamNijin&langs_count=10&title_color=0891b2&text_color=#000000&icon_color=0891b2&" alt="Top Languages" margin-top="10px" height="400px"/></a>
-  </p> -->
+| Domain | Focus Areas |
+| :--- | :--- |
+| **AI & Agentic Systems** | LLM Integration, AI Agents, MCP, Workflow Orchestration |
+| **Data Engineering & Analytics** | Informatica IDMC, ETL/ELT, Data Pipelines, Power BI |
+| **Enterprise Integration** | CDI, CAI, REST APIs, Cloud Integration |
+| **Data Management & Governance** | MDM SaaS, CDQ, Data Modeling, Data Quality |
+| **Cloud & Data Platforms** | Azure, AWS, Cloud Data Architecture |
+| **Software Engineering** | Python, React.js, Node.js, Express.js |
+| **Enterprise Automation** | Microsoft Power Platform, Power Automate, Dataverse |
+| **Applied AI** | Machine Learning, Deep Learning, Computer Vision |
+| **Solution Architecture** | System Design, Technical Leadership, Solution Delivery |
 
-<h3 align="left">Support Me</h3><br>
-<a href="https://www.buymeacoffee.com/samnijin56v"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="samnijin56v" /></a><br><br>
+---
+
+## Technology Stack
+
+### AI & Agentic Systems
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=3776AB)
+![OpenAI](https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-0D1117?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/Model_Context_Protocol-0D1117?style=for-the-badge&logo=modelcontextprotocol&logoColor=white)
+![Phoenix](https://img.shields.io/badge/Phoenix_Observability-0D1117?style=for-the-badge)
+![Copilot Studio](https://img.shields.io/badge/Copilot_Studio-0D1117?style=for-the-badge)
+
+`Agentic AI` `LLM Integration` `Structured Outputs`
+`Function Calling` `Tool Calling` `Workflow Orchestration`
+`Agent Observability`
+
+### Data Engineering, Integration & Analytics
+
+![Informatica](https://img.shields.io/badge/Informatica_IDMC-0D1117?style=for-the-badge&logo=informatica&logoColor=FF4D00)
+![CDI](https://img.shields.io/badge/Cloud_Data_Integration-0D1117?style=for-the-badge&logo=informatica&logoColor=FF4D00)
+![CAI](https://img.shields.io/badge/Cloud_Application_Integration-0D1117?style=for-the-badge&logo=informatica&logoColor=FF4D00)
+![CDQ](https://img.shields.io/badge/Cloud_Data_Quality-0D1117?style=for-the-badge&logo=informatica&logoColor=FF4D00)
+![MDM](https://img.shields.io/badge/MDM_SaaS-0D1117?style=for-the-badge&logo=informatica&logoColor=FF4D00)
+![Power BI](https://img.shields.io/badge/Power_BI-0D1117?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge)
+![Pandas](https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-0D1117?style=for-the-badge)
+![Jupyter](https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=F37626)
+
+`ETL/ELT` `Data Pipelines` `Data Modeling`
+`Master Data Management` `Data Governance`
+`Data Quality` `Business Intelligence` `Data Validation`
+
+### Machine Learning & Computer Vision
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=FF6F00)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=for-the-badge&logo=opencv&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=F7931E)
+
+`Deep Learning` `CNN` `Transfer Learning`
+`Image Segmentation` `Ensemble Learning` `Image Processing`
+
+### Databases & Cloud Data Platforms
+
+![MySQL](https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![SQL Server](https://img.shields.io/badge/Microsoft_SQL_Server-0D1117?style=for-the-badge)
+![Oracle](https://img.shields.io/badge/Oracle_Database-0D1117?style=for-the-badge&logo=oracle&logoColor=F80000)
+![MongoDB](https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=47A248)
+![Azure Data Lake](https://img.shields.io/badge/Azure_Data_Lake-0D1117?style=for-the-badge)
+![Azure SQL DW](https://img.shields.io/badge/Azure_SQL_Data_Warehouse-0D1117?style=for-the-badge)
+
+### Microsoft Power Platform
+
+![Power Platform](https://img.shields.io/badge/Power_Platform-0D1117?style=for-the-badge)
+![Power Apps](https://img.shields.io/badge/Power_Apps-0D1117?style=for-the-badge)
+![Power Automate](https://img.shields.io/badge/Power_Automate-0D1117?style=for-the-badge)
+![Dataverse](https://img.shields.io/badge/Dataverse-0D1117?style=for-the-badge)
+
+`Model-Driven Apps` `Canvas Apps`
+`Business Process Automation` `Approval Workflows`
+
+### Software & Application Engineering
+
+![React](https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=339933)
+![Express.js](https://img.shields.io/badge/Express.js-0D1117?style=for-the-badge&logo=express&logoColor=white)
+![Redux](https://img.shields.io/badge/Redux-0D1117?style=for-the-badge&logo=redux&logoColor=764ABC)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0D1117?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0D1117?style=for-the-badge&logo=bootstrap&logoColor=7952B3)
+![HTML5](https://img.shields.io/badge/HTML5-0D1117?style=for-the-badge&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-0D1117?style=for-the-badge)
+![Sass](https://img.shields.io/badge/Sass-0D1117?style=for-the-badge&logo=sass&logoColor=CC6699)
+
+`REST APIs` `System Design` `Solution Architecture`
+
+### Cloud, DevOps & Developer Tools
+
+![AWS](https://img.shields.io/badge/AWS-0D1117?style=for-the-badge)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0D1117?style=for-the-badge)
+![Docker](https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=FCC624)
+![Postman](https://img.shields.io/badge/Postman-0D1117?style=for-the-badge&logo=postman&logoColor=FF6C37)
+![Figma](https://img.shields.io/badge/Figma-0D1117?style=for-the-badge&logo=figma&logoColor=F24E1E)
+
+---
+
+## Certifications & Professional Development
+
+<details>
+<summary><b>Data Engineering & Enterprise Integration</b></summary>
+
+- Informatica – Cloud Application Integration
+- Informatica – Cloud Data Integration Implementation Practitioner
+- Informatica – Cloud Data Quality Implementation Practitioner
+- Informatica – MDM C360 SaaS Implementation Practitioner
+
+</details>
+
+<details>
+<summary><b>Artificial Intelligence & Automation</b></summary>
+
+- Anthropic – Introduction to Model Context Protocol
+- Informatica – GPTS-AI Agent Engineering Foundation
+- Microsoft Applied Skills – Create agents in Microsoft Copilot Studio
+
+</details>
+
+<details>
+<summary><b>Cloud & MLOps</b></summary>
+
+- Docker Foundations Professional Certificate
+- MLOps Essentials – Model Deployment and Monitoring
+- MLOps Essentials – Model Development and Integration
+
+</details>
+
+---
+
+## Areas of Interest
+
+`Agentic AI` `Intelligent Systems` `LLM Applications`
+`Model Context Protocol` `Agent Observability`
+`Enterprise Data Platforms` `Cloud Architecture`
+`Data Governance` `Engineering Automation`
+`Applied AI Research` `Computer Vision`
+
+---
+
+## GitHub Activity
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=SamNijin&theme=github-dark-blue&hide_border=true&background=0D1117" width="75%" alt="GitHub Streak" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SamNijin&bg_color=0d1117&color=7dd3fc&line=38bdf8&point=ffffff&area=true&hide_border=true" width="98%" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## Let's Connect
+
+<div align="center">
+
+Open to technical discussions, innovative ideas, and meaningful collaborations in AI, data, and engineering.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=googlechrome&logoColor=38BDF8)](https://samnijin.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0077B5)](https://www.linkedin.com/in/sam-nijin/)
+[![Email](https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:samnijin562@gmail.com)
+[![Kaggle](https://img.shields.io/badge/Kaggle-0D1117?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/samnijin)
+[![Stack Overflow](https://img.shields.io/badge/Stack_Overflow-0D1117?style=for-the-badge&logo=stackoverflow&logoColor=F58025)](https://stackoverflow.com/users/21349615)
+[![HackerRank](https://img.shields.io/badge/HackerRank-0D1117?style=for-the-badge&logo=hackerrank&logoColor=00EA64)](https://www.hackerrank.com/samnijin562)
+[![X](https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/samnijins)
+[![Instagram](https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F)](https://instagram.com/samnijin_s)
+
+<br/>
+
+**Research. Architect. Engineer. Innovate.**
+
+[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=flat-square&logo=buymeacoffee&logoColor=black)](https://www.buymeacoffee.com/samnijin56v)
+
+![Profile Views](https://komarev.com/ghpvc/?username=SamNijin&color=164e63&style=flat-square&label=Profile+Views)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102C3E,100:164E63&height=100&section=footer" width="100%" />
+
+</div>
