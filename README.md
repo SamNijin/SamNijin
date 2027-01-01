@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102C3E,100:164E63&height=230&section=header&text=Sam%20Nijin%20S&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%26%20Agentic%20Systems%20%7C%20Data%20Engineering%20%7C%20Enterprise%20Integration&descSize=13&descAlignY=55" width="100%" alt="Sam Nijin S" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102C3E,100:164E63&height=230&section=header&text=Sam%20Nijin%20S&fontSize=55&fontColor=FFFFFF&fontAlignY=35&desc=Agentic%20AI%20-%20Data%20Engineering%20-%20Enterprise%20Integration&descSize=17&descAlignY=55" width="100%" alt="Sam Nijin S" />
+
 
 ### Engineering intelligent systems. Architecting scalable data solutions.
 
